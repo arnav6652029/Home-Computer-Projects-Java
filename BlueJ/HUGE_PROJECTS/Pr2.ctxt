@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=Pr2
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=nsu\ stotal\ nmcu\ mctotal\ ndu\ dtotal
+comment2.target=void\ display_bill(int,\ int,\ int,\ int,\ int,\ int)
+numComments=3

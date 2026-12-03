@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Pr5
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=x
+comment2.target=int\ reverse(int)
+comment3.params=y
+comment3.target=int\ prime(int)
+comment4.params=z
+comment4.target=boolean\ prime2(int)
+numComments=5

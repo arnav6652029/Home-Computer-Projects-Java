@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Temparature
+comment1.params=F1\ F2
+comment1.target=Temparature(int,\ int)
+comment2.params=
+comment2.target=void\ input()
+comment3.params=
+comment3.target=void\ compute()
+comment4.params=
+comment4.target=void\ display()
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+numComments=6

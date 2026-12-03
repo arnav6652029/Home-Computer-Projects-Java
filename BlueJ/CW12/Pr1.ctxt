@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Pr1
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=n
+comment2.target=int\ trial(int)
+comment3.params=a\ b
+comment3.target=int\ trial(int,\ int)
+numComments=4

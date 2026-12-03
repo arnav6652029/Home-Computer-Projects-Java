@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=Pr3
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=ch
+comment2.target=void\ pinput(int)
+comment3.params=
+comment3.target=int\ checkteacher()
+comment4.params=
+comment4.target=void\ attendance()
+comment5.params=
+comment5.target=void\ marks()
+comment6.params=
+comment6.target=void\ edit_student_subject()
+comment7.params=
+comment7.target=void\ report_card()
+numComments=8
